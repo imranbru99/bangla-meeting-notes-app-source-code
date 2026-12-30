@@ -1,0 +1,1 @@
+{{define "page"}}{{template "pubtop" .}}<div class="wrap page narrow"><h1>{{t "About %s" (t .Brand.Name)}}</h1>{{range .Brand.About}}<p>{{t .}}</p>{{end}}<p>{{t "Designed and built by"}} <a href="https://imrandev.bd">Imran Ahmed</a>. <a href="https://imrandev.bd/contact">{{t "Write to him for custom work"}}</a>.</p></div>{{template "pubend" .}}{{end}}
